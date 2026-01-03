@@ -1,0 +1,4 @@
+__pycache__/
+secom_data/
+venv/
+lstm_fcn_secom.pth
